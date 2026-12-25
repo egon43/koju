@@ -281,8 +281,7 @@ private struct TimesRow: View {
                 // Counts down by itself, no timeline reload needed.
                 Group {
                     if leaveAt > .now {
-                        Text(timerInterval: Date.now...leaveAt, countsDown: true)
-                            .monospacedDigit()
+                        Countdown(until: leaveAt)
                     } else {
                         Text("kohe")
                     }

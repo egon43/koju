@@ -7,6 +7,7 @@ struct TripLiveActivity: Widget {
     var body: some WidgetConfiguration {
         ActivityConfiguration(for: TripActivityAttributes.self) { context in
             LockScreenView(state: context.state)
+                .environment(\.locale, AppLanguage.current.locale)
                 .activityBackgroundTint(Color.surface)
                 .activitySystemActionForegroundColor(Color.ink)
                 .widgetURL(AppURL.go)
@@ -28,9 +29,11 @@ struct TripLiveActivity: Widget {
                         Text(state.arrival, style: .time)
                             .font(.koju(Typeface.bold, 17))
                     }
+                    .environment(\.locale, AppLanguage.current.locale)
                 }
                 DynamicIslandExpandedRegion(.bottom) {
                     RideSummary(state: state, palette: .island)
+                        .environment(\.locale, AppLanguage.current.locale)
                 }
             } compactLeading: {
                 if let ride = state.ride {
@@ -114,9 +117,7 @@ private struct RideSummary: View {
                 HStack(spacing: 6) {
                     if ride.departure > .now {
                         Text("Väljub")
-                        Text(timerInterval: Date.now...ride.departure, countsDown: true)
-                            .monospacedDigit()
-                            .fixedSize()
+                        Countdown(until: ride.departure)
                             .foregroundStyle(palette.countdownOnPill ? Color.onPrimary : Color.primary)
                             .padding(.horizontal, palette.countdownOnPill ? 8 : 0)
                             .padding(.vertical, palette.countdownOnPill ? 2 : 0)
