@@ -194,8 +194,12 @@ struct SettingsView: View {
                     // Required attribution for the timetable and map data.
                     Eyebrow(text: "Andmeallikad")
                         .padding(.top, 20)
-                    SourceLink(title: "Transitous", url: "https://transitous.org/sources/")
-                    SourceLink(title: "© OpenStreetMap", url: "https://www.openstreetmap.org/copyright")
+                    ExternalLink(title: "Transitous", url: "https://transitous.org/sources/")
+                    ExternalLink(title: "© OpenStreetMap", url: "https://www.openstreetmap.org/copyright")
+
+                    Eyebrow(text: "Privaatsus")
+                        .padding(.top, 20)
+                    ExternalLink(title: localized("Privaatsuspoliitika"), url: "https://giffi.ee/koju/privacy")
                 }
                 .padding(20)
             }
@@ -214,7 +218,7 @@ struct SettingsView: View {
     }
 }
 
-private struct SourceLink: View {
+private struct ExternalLink: View {
     var title: String
     var url: String
 
