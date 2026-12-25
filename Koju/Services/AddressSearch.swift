@@ -1,6 +1,6 @@
 import Foundation
 
-/// Estonian official address search (In-ADS, Maa- ja Ruumiamet). Free, no API key.
+/// Estonian official address search (In-AKS, Maa- ja Ruumiamet). Free, no API key.
 struct AddressSearch {
     var session: URLSession = .shared
 
@@ -8,7 +8,7 @@ struct AddressSearch {
         let trimmed = query.trimmingCharacters(in: .whitespacesAndNewlines)
         guard trimmed.count >= 3 else { return [] }
 
-        var components = URLComponents(string: "https://inaadress.maaamet.ee/inaadress/gazetteer")!
+        var components = URLComponents(string: "https://aks.geoportaal.ee/inaks/inaadress/gazetteer")!
         components.queryItems = [
             URLQueryItem(name: "address", value: trimmed),
             URLQueryItem(name: "results", value: "6"),

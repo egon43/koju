@@ -17,7 +17,7 @@ struct PlaceSuggestion: Identifiable {
 /// Finds places by name or address as the user types: "Kosmos kino", "Mustakivi keskus", "Ehitajate tee 5".
 ///
 /// Apple MapKit does the work: free, on-device, worldwide (tourists), and knows shops, cinemas, hotels.
-/// Estonia's official address register (In-ADS) is the fallback when MapKit finds nothing.
+/// Estonia's official address register (In-AKS) is the fallback when MapKit finds nothing.
 @MainActor
 final class PlaceSearch: NSObject, ObservableObject, MKLocalSearchCompleterDelegate {
     @Published private(set) var suggestions: [PlaceSuggestion] = []

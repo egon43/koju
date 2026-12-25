@@ -35,7 +35,7 @@ lihtne vastus → juhendamine (`TripGuide`: Live Activity + teavitused). Vidin t
   avatud lähtekoodiga mitteärilistele äppidele ([reeglid](https://transitous.org/api/)). Seepärast küsib vidin teed harva: üks päring katab kuni tunni väljumised.
   Kui teed koodist oma äpi, muuda `TransitousClient.userAgent` enda omaks.
 - **Kohad ja aadressid:** Apple MapKit (`MKLocalSearchCompleter`), mis leiab ka kohti nime järgi ("Kosmos kino", "Mustakivi keskus") ja töötab üle maailma.
-  Kui MapKit midagi ei leia, kasutatakse [In-ADS](https://inaadress.maaamet.ee)-i, Maa- ja Ruumiameti aadressiotsingut.
+  Kui MapKit midagi ei leia, kasutatakse [In-AKS](https://aks.geoportaal.ee/inaks/generaator/)-i, Maa- ja Ruumiameti aadressiotsingut.
   Debug-build'is käivitusargument `-searchQuery "Kosmos kino"` täidab otsinguvälja.
 
 ## Lingid ja QR-koodid
