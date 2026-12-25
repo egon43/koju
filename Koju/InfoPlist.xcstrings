@@ -1,0 +1,54 @@
+{
+  "sourceLanguage" : "et",
+  "strings" : {
+    "CFBundleDisplayName" : {
+      "comment" : "Bundle display name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "et" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Koju"
+          }
+        }
+      },
+      "shouldTranslate" : false
+    },
+    "CFBundleName" : {
+      "comment" : "Bundle name",
+      "extractionState" : "extracted_with_value",
+      "localizations" : {
+        "et" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Koju"
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription" : {
+      "comment" : "Privacy - Location When In Use Usage Description",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koju needs your location to find the nearest stop and the way to your destination."
+          }
+        },
+        "et" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koju vajab sinu asukohta, et leida lähim peatus ja tee sihtkohta."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Koju нужно ваше местоположение, чтобы найти ближайшую остановку и путь к цели."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
